@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://goldcoaststages.com/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/downtown-street-festival-stage.jpg</image:loc>
+      <image:title>Downtown street festival stage with solid gray Gold Coast Stages banners</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/civic-plaza-amphitheater-stage.jpg</image:loc>
+      <image:title>Civic plaza amphitheater stage with solid gray Gold Coast Stages banners</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/outdoor-park-stage-aluminum-box-truss.jpg</image:loc>
+      <image:title>Outdoor park stage with aluminum box-truss and ADA ramp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/stage-canopy-blueprint-cad-drawing.png</image:loc>
+      <image:title>Stage and canopy CAD blueprint, isometric and elevation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/outdoor-truss-stage-rigged-lighting.jpg</image:loc>
+      <image:title>Outdoor aluminum truss stage with rigged lighting</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/modular-elevated-ada-stage-platform.jpg</image:loc>
+      <image:title>Modular elevated ADA stage platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/outdoor-elevated-viewing-platform.jpg</image:loc>
+      <image:title>Outdoor elevated modular viewing platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/festival-shade-canopy-box-truss.jpg</image:loc>
+      <image:title>Festival shade canopy on aluminum box-truss towers</image:title>
+    </image:image>
+  </url>
+</urlset>
