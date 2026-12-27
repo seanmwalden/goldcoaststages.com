@@ -888,3 +888,64 @@ fieldset {
     scroll-behavior: auto;
   }
 }
+
+
+/* Bio portrait draft */
+.about-side {
+  display: grid;
+  gap: 22px;
+  align-content: start;
+}
+
+.bio-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bio-portrait {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+}
+
+.bio-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.bio-portrait-selfie img {
+  object-position: 62% center;
+}
+
+.bio-portraits-caption {
+  margin: -10px 0 0;
+  color: var(--muted-2);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .bio-portraits {
+    max-width: 520px;
+  }
+}
+
+@media (max-width: 420px) {
+  .bio-portraits {
+    gap: 8px;
+  }
+
+  .bio-portraits-caption {
+    font-size: clamp(0.5rem, 2.6vw, 0.64rem);
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+  }
+}
