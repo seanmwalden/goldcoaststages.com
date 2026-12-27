@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://goldcoaststages.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -36,6 +36,14 @@
     <image:image>
       <image:loc>https://goldcoaststages.com/images/festival-shade-canopy-box-truss.jpg</image:loc>
       <image:title>Festival shade canopy on aluminum box-truss towers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/sean-walden.jpg</image:loc>
+      <image:title>Sean, founder of Gold Coast Stages, on a tall scenic unit in a theater</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://goldcoaststages.com/images/sean-walden-festival-selfie.jpg</image:loc>
+      <image:title>Sean high above an outdoor festival stage under construction</image:title>
     </image:image>
   </url>
 </urlset>

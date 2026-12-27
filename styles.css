@@ -949,3 +949,73 @@ fieldset {
     white-space: nowrap;
   }
 }
+
+/* Stage rentals & service area section (SEO draft) */
+.staging-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.staging-card {
+  padding: 22px 20px;
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+}
+
+.staging-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.45rem;
+}
+
+.staging-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.area-served {
+  margin-top: 34px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.area-served h3 {
+  margin: 0 0 8px;
+}
+
+.area-served p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  max-width: 680px;
+}
+
+.city-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.city-list li {
+  padding: 6px 12px;
+  border: 1px solid var(--line-strong);
+  color: var(--gold-bright);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .staging-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .staging-grid {
+    grid-template-columns: 1fr;
+  }
+}
